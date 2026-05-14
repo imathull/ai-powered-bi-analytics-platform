@@ -1,0 +1,46 @@
+order_id,order_date,customer_id,customer_name,segment,region,country,product_id,product_name,category,quantity,unit_price,discount,revenue,cost
+ORD-1001,2025-01-06,C-001,Asha Retail,SMB,Kerala,India,P-101,Laptop Pro,Electronics,4,72000,0.05,273600,198000
+ORD-1002,2025-01-12,C-002,Metro Foods,Enterprise,Karnataka,India,P-204,Inventory Suite,Software,8,15500,0.10,111600,43000
+ORD-1003,2025-01-18,C-003,Sunrise Textiles,SMB,Tamil Nadu,India,P-310,Barcode Scanner,Hardware,12,6400,0.00,76800,49200
+ORD-1004,2025-02-04,C-004,Northstar Clinic,Enterprise,Maharashtra,India,P-401,Analytics License,Software,15,18900,0.08,260820,82000
+ORD-1005,2025-02-15,C-005,Blue Ocean Mart,SMB,Kerala,India,P-102,Tablet Air,Electronics,9,32500,0.04,280800,189000
+ORD-1006,2025-02-22,C-006,Eastern Traders,SMB,West Bengal,India,P-215,POS Terminal,Hardware,7,21800,0.05,144970,92000
+ORD-1007,2025-03-05,C-007,Green Basket,SMB,Karnataka,India,P-204,Inventory Suite,Software,6,15500,0.00,93000,31000
+ORD-1008,2025-03-19,C-001,Asha Retail,SMB,Kerala,India,P-401,Analytics License,Software,4,18900,0.03,73332,24000
+ORD-1009,2025-03-28,C-008,Urban Furnishings,Enterprise,Delhi,India,P-101,Laptop Pro,Electronics,3,72000,0.07,200880,148000
+ORD-1010,2025-04-08,C-009,Coastal Pharmacy,SMB,Kerala,India,P-215,POS Terminal,Hardware,5,21800,0.00,109000,67000
+ORD-1011,2025-04-18,C-010,Vertex Logistics,Enterprise,Maharashtra,India,P-401,Analytics License,Software,20,18900,0.12,332640,110000
+ORD-1012,2025-04-26,C-002,Metro Foods,Enterprise,Karnataka,India,P-103,Smart Display,Electronics,10,28900,0.06,271660,184000
+ORD-1013,2025-05-07,C-011,Lotus Books,SMB,Tamil Nadu,India,P-310,Barcode Scanner,Hardware,16,6400,0.02,100352,63200
+ORD-1014,2025-05-17,C-012,Hillview Resorts,Enterprise,Kerala,India,P-501,Forecasting Add-on,Software,12,22500,0.05,256500,84000
+ORD-1015,2025-05-30,C-013,Rivera Stores,SMB,Goa,India,P-102,Tablet Air,Electronics,6,32500,0.08,179400,126000
+ORD-1016,2025-06-10,C-003,Sunrise Textiles,SMB,Tamil Nadu,India,P-204,Inventory Suite,Software,5,15500,0.00,77500,26000
+ORD-1017,2025-06-21,C-014,Nova Labs,Enterprise,Telangana,India,P-101,Laptop Pro,Electronics,8,72000,0.10,518400,355000
+ORD-1018,2025-06-29,C-015,Silverline Stores,SMB,Kerala,India,P-215,POS Terminal,Hardware,11,21800,0.04,230208,146000
+ORD-1019,2025-07-08,C-004,Northstar Clinic,Enterprise,Maharashtra,India,P-501,Forecasting Add-on,Software,18,22500,0.07,376650,124000
+ORD-1020,2025-07-18,C-016,Skyline Retail,SMB,Delhi,India,P-103,Smart Display,Electronics,7,28900,0.03,196231,133000
+ORD-1021,2025-07-26,C-017,Spice Route Foods,SMB,Karnataka,India,P-310,Barcode Scanner,Hardware,20,6400,0.00,128000,79000
+ORD-1022,2025-08-06,C-018,Meadow Health,Enterprise,Kerala,India,P-401,Analytics License,Software,22,18900,0.09,378378,126000
+ORD-1023,2025-08-16,C-019,Crescent Traders,SMB,West Bengal,India,P-102,Tablet Air,Electronics,5,32500,0.05,154375,105000
+ORD-1024,2025-08-25,C-020,Orbit Manufacturing,Enterprise,Tamil Nadu,India,P-101,Laptop Pro,Electronics,10,72000,0.08,662400,462000
+ORD-1025,2025-09-04,C-001,Asha Retail,SMB,Kerala,India,P-501,Forecasting Add-on,Software,7,22500,0.00,157500,52000
+ORD-1026,2025-09-14,C-010,Vertex Logistics,Enterprise,Maharashtra,India,P-204,Inventory Suite,Software,12,15500,0.04,178560,59000
+ORD-1027,2025-09-27,C-021,Capital Stationers,SMB,Delhi,India,P-215,POS Terminal,Hardware,9,21800,0.06,184428,116000
+ORD-1028,2025-10-09,C-022,Oceanic Exports,Enterprise,Goa,India,P-401,Analytics License,Software,24,18900,0.10,408240,132000
+ORD-1029,2025-10-19,C-012,Hillview Resorts,Enterprise,Kerala,India,P-103,Smart Display,Electronics,14,28900,0.05,384370,259000
+ORD-1030,2025-10-30,C-023,Saffron Home,SMB,Karnataka,India,P-310,Barcode Scanner,Hardware,15,6400,0.00,96000,59500
+ORD-1031,2025-11-05,C-024,Prime Auto,Enterprise,Tamil Nadu,India,P-101,Laptop Pro,Electronics,12,72000,0.09,786240,545000
+ORD-1032,2025-11-16,C-005,Blue Ocean Mart,SMB,Kerala,India,P-204,Inventory Suite,Software,9,15500,0.03,135315,45000
+ORD-1033,2025-11-25,C-025,Central Chemists,SMB,Maharashtra,India,P-215,POS Terminal,Hardware,13,21800,0.04,272064,171000
+ORD-1034,2025-12-03,C-026,Pearl Hotels,Enterprise,Kerala,India,P-501,Forecasting Add-on,Software,25,22500,0.08,517500,170000
+ORD-1035,2025-12-14,C-014,Nova Labs,Enterprise,Telangana,India,P-401,Analytics License,Software,28,18900,0.12,465696,152000
+ORD-1036,2025-12-26,C-027,Harbor Retail,SMB,Goa,India,P-102,Tablet Air,Electronics,8,32500,0.05,247000,168000
+ORD-1037,2026-01-09,C-028,Indigo Supplies,SMB,Kerala,India,P-310,Barcode Scanner,Hardware,17,6400,0.00,108800,68000
+ORD-1038,2026-01-20,C-002,Metro Foods,Enterprise,Karnataka,India,P-501,Forecasting Add-on,Software,16,22500,0.06,338400,111000
+ORD-1039,2026-02-02,C-029,Zenith Retail,Enterprise,Delhi,India,P-101,Laptop Pro,Electronics,9,72000,0.07,602640,418000
+ORD-1040,2026-02-18,C-030,Royal Medicals,SMB,Maharashtra,India,P-215,POS Terminal,Hardware,10,21800,0.03,211460,132000
+ORD-1041,2026-03-03,C-018,Meadow Health,Enterprise,Kerala,India,P-401,Analytics License,Software,26,18900,0.10,442260,146000
+ORD-1042,2026-03-17,C-031,Atlas Stores,SMB,Tamil Nadu,India,P-102,Tablet Air,Electronics,7,32500,0.04,218400,149000
+ORD-1043,2026-04-06,C-032,Summit Clinics,Enterprise,Karnataka,India,P-501,Forecasting Add-on,Software,21,22500,0.05,448875,147000
+ORD-1044,2026-04-19,C-033,Eastline Wholesale,SMB,West Bengal,India,P-103,Smart Display,Electronics,11,28900,0.06,298826,201000
+

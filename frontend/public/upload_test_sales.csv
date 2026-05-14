@@ -1,0 +1,13 @@
+order_id,order_date,customer_id,customer_name,segment,region,country,product_id,product_name,category,quantity,unit_price,discount,revenue,cost
+TEST-9001,2026-01-05,C-901,Alpha Stores,SMB,Kerala,India,P-701,Cloud POS,Software,5,12000,0.05,,35000
+TEST-9002,2026-01-14,C-902,Bright Retail,Enterprise,Karnataka,India,P-702,Analytics Pro,Software,12,18000,0.10,194400,82000
+TEST-9002,2026-01-14,C-902,Bright Retail,Enterprise,Karnataka,India,P-702,Analytics Pro,Software,12,18000,0.10,194400,82000
+TEST-9003,2026-02-02,C-903,Coastal Mart,,Kerala,India,P-703,Barcode Kit,Hardware,10,5500,0.00,55000,31000
+TEST-9004,2026-02-19,C-904,Delta Foods,SMB,Tamil Nadu,India,P-704,Smart Display,Electronics,4,28500,0.08,,76000
+TEST-9005,2026-03-07,C-905,Eastern Supplies,SMB,West Bengal,India,P-705,Tablet Lite,Electronics,9,24000,0.05,205200,
+TEST-9006,2026-03-21,C-906,Fusion Clinics,Enterprise,Maharashtra,India,P-706,Forecast Add-on,Software,15,22000,0.12,290400,105000
+TEST-9007,2026-04-03,C-907,Green Basket,SMB,Karnataka,India,P-703,Barcode Kit,Hardware,8,5500,0.00,44000,25000
+TEST-9008,2026-04-17,C-908,Harbor Hotels,Enterprise,Goa,India,P-702,Analytics Pro,Software,18,18000,0.07,301320,118000
+TEST-9009,not-a-date,C-909,Indigo Traders,SMB,Delhi,India,P-704,Smart Display,Electronics,3,28500,0.04,82080,52000
+TEST-9010,2026-05-06,C-910,,SMB,Kerala,India,P-701,Cloud POS,Software,7,12000,0.05,79800,41000
+TEST-9011,2026-05-18,C-911,Zenith Labs,Enterprise,Telangana,India,P-799,Enterprise AI Bundle,Software,1,950000,0.00,950000,420000
