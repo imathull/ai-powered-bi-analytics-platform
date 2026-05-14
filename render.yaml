@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: ai-bi-backend
+    env: docker
+    dockerfilePath: backend/Dockerfile
+    plan: free
+    envVars:
+      - key: PORT
+        value: 8000
+      - key: DATABASE_URL
+        value: sqlite:///./analytics.db
+      - key: SECRET_KEY
+        generateValue: true
+      - key: SEED_DEMO_DATA
+        value: "true"
+      - key: FRONTEND_ORIGIN
+        value: "http://localhost:5173" # You will need to update this to your Vercel URL in the Render UI
